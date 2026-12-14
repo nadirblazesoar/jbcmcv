@@ -1,0 +1,18 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Foundry
+out/
+cache/
+broadcast/
+
+# Coverage
+coverage/
+lcov.info
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+*.swp
